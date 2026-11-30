@@ -56,10 +56,10 @@ ScanStatus = Literal["success", "partial", "failed", "cancelled"]
 # must not be ambiguous between "bad argv" and "partial scan". 130 survives only
 # a direct kill/`docker stop`; the VM's `timeout` wrapper reports 124 instead.
 EXIT_CODES: dict[ScanStatus, int] = {
-    "success": 0,
-    "failed": 1,
-    "partial": 3,
-    "cancelled": 130,
+    success: 0,
+    failed: 1,
+    partial: 3,
+    cancelled: 130,
 }
 
 # SIGTERM handling. The handler may only RAISE while a pipeline subprocess
