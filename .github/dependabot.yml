@@ -22,6 +22,9 @@ updates:
     labels:
       - "dependencies"
       - "docker"
+    update-types:
+      - security
+      - dependency-lockfile
     ignore:
       # uv moves only by hand, both pins in one PR (the src/Dockerfile uv image and
       # setup-uv's `version:` in ci.yml): Dependabot never bumps setup-uv's `version:`.
